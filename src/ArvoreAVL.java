@@ -83,12 +83,13 @@ public class ArvoreAVL <T extends Comparable <T>> {
 
     public void exibir(){
       emOrdem(raiz);
+      System.out.println();
     }
 
    private void emOrdem(No <T> noAtual){
       if(noAtual != null){
         emOrdem(noAtual.getEsquerdo());
-        System.out.println(noAtual.getValor());
+        System.out.print(noAtual.getValor() + " ");
         emOrdem(noAtual.getDireito());
       }
     }
