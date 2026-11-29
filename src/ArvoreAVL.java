@@ -7,6 +7,10 @@ public class ArvoreAVL <T extends Comparable <T>> {
         this.tamanho = 0;
     }
 
+    public T getRaiz(){
+      return (raiz == null)? null: raiz.getValor();
+    }
+
     public boolean inserir(T valor) {
         int tamanhoAntes = tamanho;
         raiz = inserir(raiz, valor);
